@@ -44,3 +44,18 @@ end [ label ];
 block 可以具有位於區塊的開頭和結尾的可選 `label`。區塊以 `end` 關鍵字後的分號 (;) 結尾。
 
 [postgresqltutorial | block-structure](https://www.postgresqltutorial.com/postgresql-plpgsql/plpgsql-block-structure/)
+
+## Row Types
+Row variable 或 row-type variable 是複合類型的變量，可以儲存結果集的整個 row。這些 row variable 可以保存 `select into` 或 `for` 語句傳回的整行。
+
+```sql
+row_variable table_name%ROWTYPE;
+row_variable view_name%ROWTYPE;
+```
+1. 指定變數名稱
+2. 提供 Table 或 VIEW 的名稱，後面跟著 % 和 ROWTYPE。
+
+```sql
+-- 宣告一個名為 selected_actor 的 row variable，其類型與 actor table 中的行相同。
+selected_actor actor%rowtype;
+```
