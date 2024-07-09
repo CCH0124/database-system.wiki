@@ -21,6 +21,7 @@ $$;
 5. 在  dollar-quoted 的字串($$)常數中放置一個區塊來定義函數體。
 
 >若要從函數傳回一行或多行，可以使用 `returns setof` 選項。
+>若要定義傳回表格的函數，可以使用 [returns table](https://www.postgresqltutorial.com/postgresql-plpgsql/plpgsql-function-returns-a-table/)
 
 ## Block Structure
 
